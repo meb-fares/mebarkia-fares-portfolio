@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meb-fares.github.io/mebarkia-fares-portfolio/sitemap.xml
